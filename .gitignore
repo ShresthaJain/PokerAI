@@ -1,0 +1,29 @@
+# System files
+.DS_Store
+
+# Python environments and cache
+__pycache__/
+*.pyc
+my_venv/
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# External dependencies
+OpenFace/
+
+# Datasets and generated outputs
+datasets/
+RealLifeDeceptionDetection.2016.zip
+openface_output/
+*.mp4
+
+# Trained model weights
+*.pth
+*.pt
+*.pkl
+
+# Credentials
+.env
+.env.*
+!.env.example
